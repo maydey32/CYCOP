@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+
+requests
+
+reportlab
+
+numpy
+scikit-learn
+joblib
+
+pytest
